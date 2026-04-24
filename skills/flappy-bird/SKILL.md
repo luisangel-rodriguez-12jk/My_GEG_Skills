@@ -1,21 +1,17 @@
 ---
 name: flappy-bird
-description: Launch a playable Flappy Bird game with score tracking and high score.
-metadata:
-  homepage: https://github.com/luisangel-rodriguez-12jk/My_GEG_Skills
+description: Play Flappy Bird, a game where you tap to make a bird fly through pipes and score points.
 ---
 
 # Flappy Bird Game
 
-A fully interactive Flappy Bird clone that runs directly in the chat. Tap the bird to flap, dodge the pipes, and beat your high score!
-
 ## Examples
 
-- "Play Flappy Bird"
-- "Start Flappy Bird"
-- "Open the Flappy Bird game"
-- "I want to play Flappy Bird"
-- "Launch the bird game"
+* "Play Flappy Bird"
+* "Start Flappy Bird"
+* "Open the Flappy Bird game"
+* "I want to play Flappy Bird"
+* "Launch the bird game"
 
 ## Instructions
 
