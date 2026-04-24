@@ -1,24 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>Flappy Bird Skill Runner</title>
-</head>
-<body>
-  <script>
-    window['ai_edge_gallery_get_result'] = async (_data) => {
-      try {
-        return JSON.stringify({
-          result: 'Flappy Bird loaded! Tap the preview card to play. Tap the screen to flap the bird and dodge the pipes. Good luck!',
-          webview: {
-            url: 'game.html',
-            aspectRatio: 0.6
-          }
-        });
-      } catch (e) {
-        return JSON.stringify({ error: `Failed to launch Flappy Bird: ${e.message}` });
-      }
-    };
-  </script>
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Flappy Bird</title>
+  </head>
+  <body>
+    <script>
+      window['ai_edge_gallery_get_result'] = async (data) => {
+        try {
+          return JSON.stringify({
+            result: 'Flappy Bird loaded! Tap the preview card to play. Tap the screen to flap and dodge the pipes.',
+            webview: {
+              url: 'game.html',
+              aspectRatio: 0.6
+            }
+          });
+        } catch (e) {
+          return JSON.stringify({ error: 'Failed to launch Flappy Bird: ' + e.message });
+        }
+      };
+    </script>
+  </body>
 </html>

@@ -1,15 +1,15 @@
 ---
 name: flappy-bird
-description: Play Flappy Bird, a game where you tap to make a bird fly through pipes and score points.
+description: Play a Flappy Bird game. Tap to flap the bird and dodge the pipes to get the highest score.
 ---
 
-# Flappy Bird Game
+# Flappy Bird
 
 ## Examples
 
 * "Play Flappy Bird"
 * "Start Flappy Bird"
-* "Open the Flappy Bird game"
+* "Open Flappy Bird"
 * "I want to play Flappy Bird"
 * "Launch the bird game"
 
@@ -17,4 +17,4 @@ description: Play Flappy Bird, a game where you tap to make a bird fly through p
 
 Call the `run_js` tool with no additional data required.
 
-IMPORTANT: Once the game loads, tell the user to tap the preview card to expand it and start playing. Do NOT describe the game controls — the game screen itself shows instructions.
+Tell the user to tap the preview card to start playing.
