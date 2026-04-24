@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flappy Bird Skill Runner</title>
+</head>
+<body>
+  <script>
+    window['ai_edge_gallery_get_result'] = async (_data) => {
+      try {
+        return JSON.stringify({
+          result: 'Flappy Bird loaded! Tap the preview card to play. Tap the screen to flap the bird and dodge the pipes. Good luck!',
+          webview: {
+            url: 'game.html',
+            aspectRatio: 0.6
+          }
+        });
+      } catch (e) {
+        return JSON.stringify({ error: `Failed to launch Flappy Bird: ${e.message}` });
+      }
+    };
+  </script>
+</body>
+</html>
