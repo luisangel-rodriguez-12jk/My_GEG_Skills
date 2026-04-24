@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\luisa\\\\Projects\\\\My_GEG_Skills\\\\skills\\\\flappy-bird\\\\scripts\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\luisa\\\\Projects\\\\My_GEG_Skills\\\\skills\\\\flappy-bird\\\\assets\")"
+    ]
+  }
+}
